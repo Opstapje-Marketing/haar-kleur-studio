@@ -9,7 +9,7 @@ from html import escape
 from urllib.parse import quote
 
 CONFIG = {
-    "site_url": "https://haar-kleur-studio.vercel.app",   # later: eigen domein
+    "site_url": "https://haarkleurstudio.nl",
     "whatsapp": "",            # internationaal zonder + of spaties, bv. 31612345678 (leeg = knop gaat naar contact)
     "instagram": "https://www.instagram.com/haar__studio/",
     "instagram_handle": "@haar__studio",
