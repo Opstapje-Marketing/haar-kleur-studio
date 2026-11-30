@@ -279,7 +279,7 @@ section{scroll-margin-top:90px}
 @media (max-width:600px){.cta-band{padding:36px 24px}}
 
 /* Footer */
-.site-footer{background:var(--night);color:var(--night-soft);padding:64px 0 28px;margin-top:96px;font-size:15px}
+.site-footer{background:var(--night);color:var(--night-soft);padding:64px 0 108px;margin-top:96px;font-size:15px}
 .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
 .site-footer .logo{color:var(--bg);font-size:28px;display:inline-block;margin-bottom:14px}
 .site-footer h3{font-family:var(--sans);font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--night-accent);font-weight:400;margin:0 0 14px}
