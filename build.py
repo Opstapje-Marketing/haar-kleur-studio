@@ -48,23 +48,19 @@ ICON_WA = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path
 ICON_ARROWS = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6 3 12l6 6M15 6l6 6-6 6"/></svg>'
 
 def ba(slug, eager=False, h="h3"):
+    """Voor/na-paar: VOOR altijd links, NA altijd rechts, zelfde formaat."""
     s, title, label, cats = WORK_BY[slug]
     lazy = "" if eager else ' loading="lazy"'
-    def img(tag, cls):
-        return (f'<img class="{cls}" src="/images/werk/{s}-{tag}-600.jpg" '
+    def img(tag):
+        word = "Voor" if tag == "voor" else "Na"
+        return (f'<div class="pair-ph pair-{tag}"><img src="/images/werk/{s}-{tag}-600.jpg" '
                 f'srcset="/images/werk/{s}-{tag}-600.jpg 600w, /images/werk/{s}-{tag}.jpg 960w" '
-                f'sizes="(max-width:600px) 92vw, (max-width:900px) 46vw, 400px" width="600" height="750" '
-                f'alt="{escape(title)} – {"voor" if tag=="voor" else "na"} de behandeling"{lazy} decoding="async">')
-    return f'''<figure class="ba-item reveal" data-cat="{cats}">
-  <div class="ba">
-    {img("na","ba-after")}
-    {img("voor","ba-before")}
-    <span class="ba-line"></span>
-    <span class="lbl lbl-voor">Voor</span><span class="lbl lbl-na">Na</span>
-    <input type="range" min="0" max="100" value="50" aria-label="Vergelijk voor en na: {escape(title)}">
-    <span class="ba-knob">{ICON_ARROWS}</span>
-  </div>
-  <figcaption class="ba-cap"><{h}>{escape(title)}</{h}><span>{escape(label)}</span></figcaption>
+                f'sizes="(max-width:700px) 46vw, (max-width:1100px) 23vw, 200px" width="600" height="750" '
+                f'alt="{escape(title)}: {word.lower()} de behandeling"{lazy} decoding="async">'
+                f'<span class="pair-lbl">{word}</span></div>')
+    return f'''<figure class="pair-item reveal" data-cat="{cats}">
+  <div class="pair">{img("voor")}{img("na")}</div>
+  <figcaption class="pair-cap"><span>{escape(label)}</span><{h}>{escape(title)}</{h}></figcaption>
 </figure>'''
 
 # ---------------------------------------------------------------- prijzen
@@ -330,11 +326,12 @@ def page_home():
   <div class="wrap">
     <div class="sec-head">
       <div><p class="eyebrow">Echt werk uit de studio</p><h2 class="h2" style="margin-top:12px">Voor &amp; <em>na</em></h2></div>
-      <p>Schuif over de foto om het verschil te zien. Alle foto's zijn van echte klanten van Haar Kleur Studio.</p>
+      <p>Links de situatie vóór de behandeling, rechts het resultaat. Alle foto's zijn van echte klanten van Haar Kleur Studio.</p>
     </div>
-    <div class="ba-grid">
+    <div class="ba-grid ba-grid-2">
 {ba("blond-correctie")}
 {ba("goudblond-bob")}
+{ba("totaal-blond")}
 {ba("blauw-naar-bruin")}
     </div>
     <div style="margin-top:36px"><a class="btn btn-ghost" href="/portfolio">Bekijk al het werk</a></div>
@@ -432,7 +429,7 @@ def page_portfolio():
   <div class="wrap">
     <p class="crumbs"><a href="/">Home</a> / Voor &amp; na</p>
     <h1>Voor &amp; <em>na</em></h1>
-    <p class="lead">Echte resultaten van echte klanten. Schuif over een foto om het verschil te zien tussen hoe ze binnenkwamen en hoe ze de studio verlieten.</p>
+    <p class="lead">Echte resultaten van echte klanten. Bij elk resultaat zie je links hoe het haar was vóór de behandeling en rechts het resultaat.</p>
   </div>
 </section>
 <section style="padding-bottom:24px">
