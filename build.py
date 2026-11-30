@@ -215,7 +215,7 @@ def footer():
         <p style="margin:0">{", ".join(AREA)}</p>
       </div>
     </div>
-    <div class="footer-bottom"><span>© 2026 Haar Kleur Studio · {CONFIG["city"]}</span><span>Behandelingen op afspraak</span></div>
+    <div class="footer-bottom"><span>© 2026 Haar Kleur Studio · {CONFIG["city"]}</span><a class="made-by" href="https://opstapje-marketing.nl" rel="noopener" aria-label="Website door Opstapje Marketing"><span>Website door</span><img src="/images/opstapje-logo-licht.png" alt="Opstapje" width="199" height="32" loading="lazy"></a></div>
   </div>
 </footer>
 <a class="wa-fab" href="{wa_url()}" aria-label="Afspraak maken via WhatsApp">{ICON_WA}<span class="wa-txt">Afspraak via WhatsApp</span></a>

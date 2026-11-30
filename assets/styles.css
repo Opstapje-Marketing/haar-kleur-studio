@@ -287,6 +287,10 @@ section{scroll-margin-top:90px}
 .site-footer a{color:var(--bg);text-decoration:none;display:inline-block;padding:4px 0}
 .site-footer a:hover{color:var(--night-accent)}
 .footer-bottom{border-top:1px solid rgba(251,247,243,.14);margin-top:44px;padding-top:22px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:13.5px}
+
+.site-footer .made-by{display:inline-flex;white-space:nowrap;align-items:center;gap:9px;padding:6px 0;color:var(--night-soft);text-decoration:none;font-size:12.5px;letter-spacing:.04em;opacity:.6;transition:opacity .2s}
+.made-by img{height:16px;width:auto}
+.site-footer .made-by:hover{opacity:1;color:var(--night-soft)}
 @media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr}}
 @media (max-width:480px){.footer-grid{grid-template-columns:1fr}}
 
