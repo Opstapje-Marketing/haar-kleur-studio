@@ -35,10 +35,10 @@ WORK = [
     ("blond-correctie", "Van strepen naar egaal koel blond", "Blondcorrectie", "blond correctie"),
     ("goudblond-bob", "Zacht goudblond met een frisse bob", "Kleurcorrectie + knippen", "blond correctie"),
     ("totaal-blond", "Licht, stralend blond", "Totaal blond", "blond"),
-    ("blauw-naar-bruin", "Van blauw naar natuurlijk bruin", "Kleurcorrectie", "correctie"),
+    ("bruin-naar-blauw", "Van natuurlijk haar naar blauw", "Kleurtransformatie", "kleur"),
     ("beige-toning", "Van koperig naar zacht beige", "Toning", "toning"),
-    ("grijsblending", "Een zachte overgang naar grijs", "Grijsblending", "kleur"),
-    ("koper-naar-kastanje", "Van fel koper naar warm kastanje", "Kleurcorrectie", "correctie"),
+    ("frisse-coupe-natuurlijk", "Een frisse coupe met een mooie, natuurlijke haarkleur", "Knippen & kleuren", "kleur"),
+    ("frisse-coupe-kleuraccenten", "Frisse coupe met levendige kleuraccenten", "Knippen & kleuren", "kleur"),
     ("glans-toning", "Diepe glans voor brunettes", "Glansbehandeling", "toning"),
     ("uitgroei-chocolade", "Rijk chocoladebruin", "Uitgroei kleuren", "kleur"),
 ]
@@ -332,7 +332,7 @@ def page_home():
 {ba("blond-correctie")}
 {ba("goudblond-bob")}
 {ba("totaal-blond")}
-{ba("blauw-naar-bruin")}
+{ba("bruin-naar-blauw")}
     </div>
     <div style="margin-top:36px"><a class="btn btn-ghost" href="/portfolio">Bekijk al het werk</a></div>
   </div>
